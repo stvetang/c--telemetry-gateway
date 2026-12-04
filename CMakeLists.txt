@@ -6,7 +6,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
-add_library(gateway_core src/version.cpp)
+add_library(gateway_core src/version.cpp src/crc16.cpp src/frame.cpp)
 target_include_directories(gateway_core PUBLIC include)
 target_compile_options(gateway_core PRIVATE -Wall -Wextra -Wpedantic)
 
