@@ -25,7 +25,7 @@ std::vector<std::uint8_t> encode_telemetry(const Telemetry& t) {
 	frame.push_back(kSync0);
         frame.push_back(kSync1);
         frame.push_back(kTypeTelemetry);
-        frame.push_back(static_cast<std::uint8_t>(kTelemetryPayloadlen));
+        frame.push_back(static_cast<std::uint8_t>(kTelemetryPayloadLen));
 	put_u16(frame, t.seq);
 	put_i32(frame, t.sensor);
 	put_i32(frame, t.actuator);

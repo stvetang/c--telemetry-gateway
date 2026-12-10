@@ -8,7 +8,7 @@ namespace gateway {
 constexpr std::uint8_t kSync0 = 0xAA;
 constexpr std::uint8_t kSync1 = 0x55;
 constexpr std::uint8_t kTypeTelemetry = 0x01;
-constexpr std::size_t kTelemetryPayloadlen = 10;
+constexpr std::size_t kTelemetryPayloadLen = 10;
 
 struct Telemetry {
 	std::uint16_t seq;
